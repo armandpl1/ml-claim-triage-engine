@@ -71,7 +71,7 @@ default-groups = ["pipeline", "train", "serve", "dev", "orchestrate"]
 [tool.uv.sources]
 torch = [{ index = "pytorch-cpu" }]
 # Shared SDK and dev tool pins: https://github.com/armandpl1/data-ml-toolkit
-data-ml-toolkit = { git = "https://github.com/armandpl1/data-ml-toolkit", tag = "v0.1.0" }
+data-ml-toolkit = { git = "https://github.com/armandpl1/data-ml-toolkit", tag = "v0.2.0" }
 
 [[tool.uv.index]]
 name = "pytorch-cpu"

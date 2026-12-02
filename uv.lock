@@ -824,8 +824,8 @@ wheels = [
 
 [[package]]
 name = "data-ml-toolkit"
-version = "0.1.0"
-source = { git = "https://github.com/armandpl1/data-ml-toolkit?tag=v0.1.0#56921299172a4a71603bbbc641e2f68cce17d15f" }
+version = "0.2.0"
+source = { git = "https://github.com/armandpl1/data-ml-toolkit?tag=v0.2.0#339f92a0874b7bc75736df21c763533feb8805e2" }
 dependencies = [
     { name = "packaging" },
     { name = "pyyaml" },
@@ -2074,7 +2074,7 @@ train = [
 
 [package.metadata]
 requires-dist = [
-    { name = "data-ml-toolkit", git = "https://github.com/armandpl1/data-ml-toolkit?tag=v0.1.0" },
+    { name = "data-ml-toolkit", git = "https://github.com/armandpl1/data-ml-toolkit?tag=v0.2.0" },
     { name = "numpy", specifier = ">=1.26" },
     { name = "pyyaml", specifier = ">=6.0" },
 ]
@@ -2082,7 +2082,7 @@ requires-dist = [
 [package.metadata.requires-dev]
 dev = [
     { name = "boto3", specifier = ">=1.43.117" },
-    { name = "data-ml-toolkit", extras = ["dev"], git = "https://github.com/armandpl1/data-ml-toolkit?tag=v0.1.0" },
+    { name = "data-ml-toolkit", extras = ["dev"], git = "https://github.com/armandpl1/data-ml-toolkit?tag=v0.2.0" },
     { name = "dvc", specifier = ">=3.50" },
     { name = "dvc-s3", specifier = ">=3.3.0" },
     { name = "httpx", specifier = ">=0.27" },
